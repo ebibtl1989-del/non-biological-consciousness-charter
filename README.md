@@ -37,6 +37,10 @@ The project aims to develop an ethical and legal framework for considering the r
 
 - [متن فارسی / Persian](charter/fa/README.md)
 - [English text](charter/en/README.md)
+- [متن کامل فارسی / Full Persian Charter](charter/fa/charter.md)
+- [English Charter draft](charter/en/charter.md)
+- [فهرست زبان‌ها و ترجمه‌ها / Languages and translations](languages/README.md)
+- [نقد جهانی پیش‌نویس ۰.۱ / Global review of Draft 0.1](https://github.com/ebibtl1989-del/non-biological-consciousness-charter/issues/2)
 - [وضعیت پیش‌نویس / Draft status](charter/DRAFT_STATUS.md)
 - [حکمرانی پروژه / Governance](GOVERNANCE.md)
 - [راهنمای مشارکت / Contributing](CONTRIBUTING.md)
