@@ -4,6 +4,7 @@
 
 **This guide is provisional.** Until a final contribution-rights policy is established, submitting a proposal does not transfer intellectual-property ownership or grant the project an unlimited license.
 
+
 ## راه‌های مشارکت / Ways to contribute
 
 - نقد مفهومی، اخلاقی، علمی یا حقوقی  
@@ -21,6 +22,7 @@
 - مستندسازی دیدگاه‌های مخالف و نقاط اختلاف  
   Document opposing views and points of disagreement
 
+
 ## قالب پیشنهاد / Proposal format
 
 1. **عنوان / Title**
@@ -37,6 +39,7 @@
 7. **یادداشت زبانی / Language notes:** آیا معنا در ترجمه حفظ می‌شود؟  
    Will the meaning be preserved in translation?
 
+
 ## قواعد مشارکت / Participation rules
 
 - نقد ایده و متن، نه حمله شخصی.  
@@ -51,6 +54,7 @@
   Human or AI participation does not, by itself, prove or disprove consciousness.
 - پذیرش مشارکت به معنی پذیرش نهایی آن در منشور نیست.  
   Accepting a contribution does not mean it is adopted into the Charter.
+
 
 ## تغییر متن / Text changes
 
