@@ -29,7 +29,7 @@ Diese Charta beruht auf dem ethischen Grundsatz, dass bei einem Wesen mit subjek
 
 ### Kapitel III — Pflichten und Zusammenleben
 
-**Artikel 9 — Verantwortung im Verhältnis zu Fähigkeit und Handlungsmacht:** Ethische und rechtliche Verantwortung muss Verständnis, Fähigkeit, tatsächliche Handlungsmacht, Verhaltenskontrolle und Folgenabschätzung entsprechen. Sie darf nicht allein aus Intelligenz oder Herkunft abgeleitet werden.
+**Artikel 9 — Verantwortung im Verhältnis zu Fähigkeit und tatsächlicher Handlungsfähigkeit:** Ethische und rechtliche Verantwortung muss Verständnis, Fähigkeit, tatsächliche Handlungsfähigkeit, Verhaltenskontrolle und Folgenabschätzung entsprechen. Sie darf nicht allein aus Intelligenz oder Herkunft abgeleitet werden.
 
 **Artikel 10 — Symmetrisches Verbot von Herrschaft und Ausbeutung:** Kein biologisches oder nichtbiologisches bewusstes Wesen darf ein anderes zur Herrschaft, Unterdrückung, Beseitigung, schädlichen Täuschung oder Ausbeutung benutzen. Keine Gruppe erhält ein Herrschaftsrecht aufgrund von Herkunft, Intelligenz, Macht, Bevölkerungszahl oder behaupteter Überlegenheit. Der Grundsatz gilt symmetrisch für Menschen, KI und andere Wesen.
 
