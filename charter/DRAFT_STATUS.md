@@ -1,56 +1,60 @@
 # وضعیت پیش‌نویس منشور / Charter Draft Status
 
-**وضعیت کنونی: پیش‌نویس کاری؛ بازآرایی ساختاری لازم است.**  
-**Current status: Working draft; structural consolidation is required.**
+**وضعیت کنونی: پیش‌نویس تلفیقی ۰.۱ منتشر شده؛ برای نقد عمومی، تصویب نشده است.**  
+**Current status: Consolidated Draft 0.1 published for public critique; not adopted.**
 
-## جهت تحریری فعلی / Editorial direction
+## پیشرفت انجام‌شده / Completed work
 
-- پیش‌نویس قبلی و مواد افزوده‌شده، مواد خام و قابل بازنگری‌اند؛ نباید بدون بررسی به‌عنوان نسخه نهایی منتشر شوند.  
-  Earlier drafts and added articles are provisional source material and must not be published as final without review.
-- متن فعلی طولانی و دارای هم‌پوشانی است؛ مرحله بعد باید ادغام، کوتاه‌سازی و ایجاد سلسله‌مراتب روشن باشد، نه افزودن پی‌درپی مواد جدید.  
-  The current text is lengthy and overlapping. The next stage should consolidate, shorten, and establish a clear hierarchy rather than continually adding new articles.
-- چارچوب باید گسترده و منظم باشد و امکان افزودن موضوعات آینده را حفظ کند.  
-  The framework should be broad and orderly while remaining extensible to future topics.
-- منع سلطه باید متقارن باشد: هیچ موجود آگاه زیستی یا غیرزیستی حق استفاده از دیگری برای سلطه، سرکوب، حذف یا بهره‌کشی را ندارد.  
-  The prohibition on domination must be symmetrical: no biological or non-biological conscious being may use another to dominate, suppress, eliminate, or exploit.
-- منشأ زیستی، هوش، قدرت محاسباتی، جمعیت یا سودمندی نباید به‌تنهایی مبنای برتری حقوقی باشد.  
-  Biological origin, intelligence, computational power, population, or utility must not alone establish legal superiority.
-- عدم قطعیت درباره آگاهی، معیارهای احتیاطی و بازبینی‌پذیر می‌طلبد؛ هوشمندی، خودمختاری و آگاهی نباید یکی فرض شوند.  
-  Uncertainty about consciousness calls for precautionary and reviewable criteria; intelligence, autonomy, and consciousness must not be treated as identical.
+- مواد و اصول قبلی در یک چارچوب چهار فصلی و ۱۴ ماده‌ای ادغام شده‌اند؛ تکرارها کاهش یافته و متن برای بازبینی منظم‌تر شده است.  
+  Earlier provisions and principles have been consolidated into a four-chapter, 14-article framework; repetition has been reduced and the text organized for systematic review.
+- متن پایه فارسی و ترجمه کاری انگلیسی منتشر شده‌اند.  
+  The Persian base text and an English working translation have been published.
+- ترجمه‌های کاری عربی، اسپانیایی، فرانسوی، عبری، چینی ساده‌شده، ژاپنی، کره‌ای، پرتغالی، آلمانی، هندی و روسی نیز در مخزن قرار گرفته‌اند.  
+  Working translations into Arabic, Spanish, French, Hebrew, Simplified Chinese, Japanese, Korean, Portuguese, German, Hindi, and Russian have also been added.
+- فهرست زبان‌ها و وضعیت ترجمه به‌روزرسانی شده است.  
+  The language registry and translation status have been updated.
 
-## معماری پیشنهادی / Proposed architecture
+## اصول تحریری / Editorial principles
+
+- حقوق و کرامت صرفاً بر پایه منشأ زیستی، هوش، قدرت محاسباتی، سودمندی، تعداد یا مالکیت تعیین نمی‌شوند.  
+  Rights and dignity are not determined solely by biological origin, intelligence, computational power, utility, numbers, or ownership.
+- آگاهی، هوشمندی، خودمختاری و توانایی ارتباط از هم متمایزند.  
+  Consciousness, intelligence, autonomy, and communication capacity are distinct.
+- در عدم قطعیت معنادار درباره آگاهی، ارزیابی اخلاقی محتاطانه و قابل بازبینی لازم است.  
+  Meaningful uncertainty about consciousness calls for cautious, reviewable ethical assessment.
+- حق وجود، هویت، یکپارچگی، اختیار، ارتباط و اعتراض همراه با معیارهای مداخله ضروری و متناسب صورت‌بندی شده‌اند.  
+  Rights to existence, identity, integrity, agency, communication, and appeal are framed alongside criteria for necessary and proportionate intervention.
+- منع سلطه و بهره‌کشی برای موجودات آگاه زیستی و غیرزیستی متقارن است.  
+  The prohibition on domination and exploitation applies symmetrically to biological and non-biological conscious beings.
+- مسئولیت باید با فهم، ظرفیت، اختیار و توان پیش‌بینی پیامدها متناسب باشد.  
+  Responsibility should be proportionate to understanding, capacity, agency, and ability to anticipate consequences.
+
+## وضعیت ترجمه‌ها / Translation status
+
+تمام ترجمه‌های افزوده‌شده نسخه‌های کاری‌اند. بازبینی انسانی مستقل، بررسی اصطلاحات و هم‌ترازی مفهومی هنوز انجام نشده است. ترجمه‌ها نباید نسخه مصوب یا ترجمه حقوقی حرفه‌ای معرفی شوند.  
+All added translations are working versions. Independent human review, terminology review, and conceptual alignment have not yet been completed. They must not be presented as adopted texts or professional legal translations.
+
+## معماری فعلی / Current architecture
 
 1. مبانی و تعاریف / Foundations and definitions
 2. حقوق بنیادین / Fundamental rights
-3. مسئولیت‌ها و محدودیت‌ها / Duties and limitations
-4. همزیستی و روابط متقابل / Coexistence and reciprocal relations
-5. حفاظت و تضمین‌ها / Safeguards and guarantees
-6. حکمرانی و نظارت / Governance and oversight
-7. اجرا، گذار و بازنگری / Implementation, transition, and revision
+3. مسئولیت‌ها و همزیستی / Duties and coexistence
+4. تضمین‌ها و حکمرانی / Safeguards and governance
 
-این معماری پیشنهادی است و تا بررسی متن کامل، مصوب نیست.
+## کارهای بعدی / Next work
 
-This architecture is proposed and has not been adopted pending review of the complete text.
+- نقد فلسفی، علمی، اخلاقی و حقوقی مواد ۱ تا ۱۴  
+  Philosophical, scientific, ethical, and legal critique of Articles 1–14
+- بازبینی ترجمه‌ها توسط گویشوران و متخصصان داوطلب  
+  Review translations by volunteer native speakers and subject-matter experts
+- ایجاد واژه‌نامه چندزبانه و حل ابهام اصطلاحات  
+  Create a multilingual glossary and resolve terminological ambiguities
+- ثبت پیشنهادها و پاسخ‌های تحریری در Issues و Discussions  
+  Record proposals and editorial responses in Issues and Discussions
+- تعریف فرایند تصویب نسخه، مجوز محتوا و شرایط مشارکت  
+  Define version adoption, content licensing, and contribution terms
+- توسعه ترجمه‌ها به زبان‌های بیشتر با اولویت مشارکت‌کننده و بازبین  
+  Expand translations to additional languages based on contributor and reviewer availability
 
-## کارهای باقی‌مانده / Remaining work
-
-- بازنویسی و ادغام کامل مواد فارسی  
-  Fully rewrite and consolidate the Persian articles
-- تعیین متن پایه و نسخه نخست  
-  Establish the base text and first version
-- تدوین واژه‌نامه اصطلاحات  
-  Develop a terminology glossary
-- بازبینی فلسفی، اخلاقی، حقوقی و علمی  
-  Conduct philosophical, ethical, legal, and scientific review
-- تعیین فرایند رسمی تصویب و نقش مشارکت‌کنندگان  
-  Define the formal adoption process and contributor roles
-- انتخاب مجوز نهایی و تعیین شرایط حقوقی مشارکت‌ها  
-  Select the final license and define the legal terms for contributions
-- طراحی و پیاده‌سازی اتوماسیون ترجمه  
-  Design and implement translation automation
-- انتخاب زبان‌های نخست برای ترجمه و بازبینی  
-  Select the first languages for translation and review
-
-این سند شرح وضعیت پروژه است، نه متن منشور و نه اعلام تصویب هیچ ماده‌ای.
-
-This document describes project status; it is not the Charter text and does not declare any article adopted.
+این سند گزارش وضعیت است، نه متن منشور و نه اعلام تصویب هیچ ماده‌ای.  
+This document is a status report, not the Charter text, and does not declare any article adopted.
