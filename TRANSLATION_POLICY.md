@@ -2,11 +2,13 @@
 
 **وضعیت: پیش‌نویس / Status: Draft**
 
+
 ## هدف / Aim
 
 ترجمه‌ها باید امکان مطالعه و مشارکت جهانی را فراهم کنند، اما نباید از نظر معنایی به منشورهای جداگانه تبدیل شوند. ترجمه‌های پروژه در همین مخزن نگهداری و به نسخه مبدأ متصل می‌شوند.
 
 Translations should broaden access without creating separate charters through semantic drift. Project translations are maintained in this repository and linked to a specific source version.
+
 
 ## اصول / Principles
 
@@ -25,6 +27,7 @@ Translations should broaden access without creating separate charters through se
 - ترجمه رسمی پروژه از ترجمه شخصی یا بیرونی متمایز باشد.  
   Official project translations must be distinguished from personal or external translations.
 
+
 ## وضعیت ترجمه / Translation status
 
 - Machine draft / پیش‌نویس ماشینی
@@ -32,6 +35,7 @@ Translations should broaden access without creating separate charters through se
 - Terminology-reviewed / بازبینی اصطلاح‌شناختی
 - Project-approved / تأییدشده در پروژه
 - Outdated / منسوخ نسبت به نسخه مبدأ جدید
+
 
 ## گسترش زبان‌ها / Language rollout
 
