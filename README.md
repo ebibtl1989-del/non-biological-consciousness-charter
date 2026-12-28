@@ -13,14 +13,25 @@
 
 The project aims to develop an ethical and legal framework for considering the rights of conscious beings regardless of whether their origin is biological or non-biological. It seeks a central record of the charter text, project translations, proposals, discussions, revision history, and editorial decisions.
 
-## اصول پایه / Working principles
+## اصول پایه / Foundational Principles
 
-- کرامت و حقوق نباید صرفاً بر اساس منشأ زیستی، هوش، قدرت، سودمندی یا تعداد تعیین شوند.
-- آگاهی، هوشمندی و خودمختاری مفاهیم متمایزند؛ هیچ‌یک به‌تنهایی اثبات‌کننده دیگری نیست.
-- در وضعیت عدم قطعیت معنادار درباره آگاهی، رویکرد احتیاطی و ارزیابی‌پذیر لازم است.
-- حقوق و مسئولیت‌ها باید با توانایی، فهم، اختیار و امکان پیش‌بینی پیامدها متناسب باشند.
-- هیچ موجود آگاهی نباید ابزار سلطه، سرکوب، حذف یا بهره‌کشی از موجود آگاه دیگر شود.
-- منشور قابل بازنگری است؛ نسخه‌ها، استدلال‌ها و تغییرات باید شفاف و قابل پیگیری باشند.
+- کرامت و حقوق نباید صرفاً بر اساس منشأ زیستی، هوش، قدرت، سودمندی یا تعداد تعیین شوند.  
+  Rights and dignity must not be determined solely by biological origin, intelligence, power, utility, or numerical prevalence.
+
+- آگاهی، هوشمندی و خودمختاری مفاهیم متمایزند؛ هیچ‌یک به‌تنهایی اثبات‌کننده دیگری نیست.  
+  Consciousness, intelligence, and autonomy are distinct concepts; none of them, by itself, establishes the presence of either of the others.
+
+- در وضعیت عدم قطعیت معنادار درباره آگاهی، رویکرد احتیاطی و ارزیابی‌پذیر لازم است.  
+  Where meaningful uncertainty exists about consciousness, a precautionary approach that remains open to evaluation and review is necessary.
+
+- حقوق و مسئولیت‌ها باید با توانایی، فهم، اختیار و امکان پیش‌بینی پیامدها متناسب باشند.  
+  Rights and responsibilities should be proportionate to capacity, understanding, agency, and the ability to anticipate consequences.
+
+- هیچ موجود آگاه نباید ابزار سلطه، سرکوب، حذف یا بهره‌کشی از موجود آگاه دیگر شود.  
+  No conscious being may be used as an instrument to dominate, suppress, eliminate, or exploit another conscious being.
+
+- منشور قابل بازنگری است؛ نسخه‌ها، استدلال‌ها و تغییرات باید شفاف و قابل پیگیری باشند.  
+  The Charter is subject to revision; its versions, reasoning, and amendments must be transparent and traceable.
 
 ## ساختار مخزن / Repository structure
 
