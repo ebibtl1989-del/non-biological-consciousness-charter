@@ -19,6 +19,7 @@ All current translations are tied to Persian Consolidated Draft 0.1. They are wo
 | हिन्दी / Hindi | hi | [हिन्दी](../charter/hi/charter.md) | Working translation |
 | Русский / Russian | ru | [Русский](../charter/ru/charter.md) | Working translation |
 
+
 ## معیار افزودن زبان / Criteria for adding languages
 
 زبان‌های بعدی باید با توجه به گستره گویشوران، دسترسی به مشارکت‌کنندگان بازبین، پوشش جغرافیایی و کمبود منابع حقوقی/اخلاقی انتخاب شوند. اولویت‌های احتمالی بعدی: بنگالی، اردو، ترکی، اندونزیایی، سواحیلی، ایتالیایی، هلندی، لهستانی، ویتنامی و تایلندی. تعداد زبان‌ها به‌تنهایی معیار کیفیت نیست؛ بازبینی انسانی و هم‌ترازی مفهومی ضروری است.
