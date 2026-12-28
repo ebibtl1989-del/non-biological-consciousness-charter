@@ -44,13 +44,13 @@ The project aims to develop an ethical and legal framework for considering the r
 - [مشارکت هوش مصنوعی / AI participation](AI_PARTICIPATION.md)
 - [بحث‌ها و پیشنهادها / Discussions and proposals](DISCUSSIONS.md)
 
-## مرجع رسمی
+## مرجع رسمی / Official project record
 
 تا زمانی که در سند حکمرانی نسخه‌ای به‌عنوان مصوب معرفی نشده، همه متن‌ها پیش‌نویس‌اند. نسخه‌های موجود در این مخزن، محل ثبت رسمی پروژه هستند؛ این امر به‌خودی‌خود مانع بحث بیرون از مخزن یا ایجاد آثار مستقل توسط دیگران نمی‌شود.
 
 Until a version is explicitly designated as adopted under the governance document, all texts are drafts. This repository is the project's official record. That status does not by itself prohibit discussion elsewhere or independent works by others.
 
-## مشارکت / Participate
+## مشارکت / Participation
 
 پیشنهادها، نقدها و اصلاحات را از مسیر GitHub Discussions و Issues مطرح کنید. تغییر مستقیم متن اصلی بدون بررسی و ثبت تصمیم تحریری، نسخه مصوب ایجاد نمی‌کند.
 
@@ -59,3 +59,5 @@ Submit proposals, critiques, and edits through GitHub Discussions and Issues. Di
 ## حقوق و مجوز / Rights and licensing
 
 فعلاً برای محتوای منشور مجوز بازتوزیع یا اقتباس انتخاب نشده است. مشاهده عمومی مخزن به‌معنای اعطای مجوز عمومی برای کپی، ترجمه، اقتباس یا انتشار مجدد نیست. وضعیت حقوقی مشارکت‌ها و مجوز نهایی باید پیش از پذیرش گسترده مشارکت‌ها به‌طور روشن تعیین شود. این توضیح جایگزین مشاوره حقوقی نیست.
+
+No redistribution or adaptation license has yet been selected for the Charter's content. Public visibility of the repository does not itself grant a general license to copy, translate, adapt, or republish its contents. The legal status of contributions and the final licensing terms must be clearly determined before broad contributions are accepted. This statement is not legal advice.
