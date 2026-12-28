@@ -2,6 +2,7 @@
 
 **وضعیت:** پیش‌نویس سیاست؛ هنوز تصویب نهایی نشده است. / **Status:** Policy draft; not formally adopted.
 
+
 ## مرجعیت / Canonical source
 
 - این مخزن محل ثبت متن مرجع، ترجمه‌های پروژه، سوابق و تصمیم‌های تحریری است.  
@@ -12,6 +13,7 @@
   Every adopted release must include a version number, date, base language, and change log.
 - ترجمه‌ها باید به نسخه مبدأ و شماره آن پیوند داشته باشند.  
   Translations must identify and link to their source text and source version.
+
 
 ## فرایند تغییر / Change process
 
@@ -29,6 +31,7 @@
    Update the text, change history, and affected translations.
 7. انتشار نسخه جدید فقط پس از اعلام وضعیت آن.  
    Publish a new version only after its status has been explicitly stated.
+
 
 ## معیارهای بررسی / Review criteria
 
@@ -49,6 +52,7 @@
 - قابلیت ترجمه بدون از دست رفتن معنای حقوقی و فلسفی  
   Translatability without loss of legal or philosophical meaning
 
+
 ## وضعیت متن / Text status
 
 - Working draft / پیش‌نویس کاری
@@ -58,11 +62,13 @@
 - Superseded / جایگزین‌شده
 - Archived / بایگانی‌شده
 
+
 ## مشارکت و مرجعیت / Participation and authority
 
 مشارکت عمومی به معنای پذیرش خودکار پیشنهاد نیست. تصمیم‌ها باید مستدل و ثبت شوند. سازوکار نهایی نمایندگی، رأی‌گیری، حل اختلاف، تعارض منافع و تصویب نسخه‌ها هنوز نیازمند طراحی است.
 
 Public participation does not imply automatic acceptance. Decisions should be reasoned and recorded. Final rules for representation, voting, dispute resolution, conflicts of interest, and adoption remain to be designed.
+
 
 ## بازنگری / Review
 
