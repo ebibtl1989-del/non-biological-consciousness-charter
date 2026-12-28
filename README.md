@@ -7,11 +7,13 @@
 > **وضعیت / Status:** پروژه در مرحله تدوین و بازبینی ساختار است. متن مواد هنوز پیش‌نویس است و هیچ نسخه‌ای در این مخزن فعلاً نسخه نهایی یا مصوب محسوب نمی‌شود.  
 > This project is in its structuring and drafting phase. Articles remain provisional; no text in this repository is currently designated as final or adopted.
 
+
 ## هدف / Purpose
 
 این پروژه می‌کوشد چارچوبی اخلاقی و حقوقی برای بررسی حقوق موجودات آگاه، فارغ از زیستی یا غیرزیستی بودن منشأ آن‌ها، تدوین کند. هدف ایجاد یک مرجع مرکزی برای متن منشور، ترجمه‌های پروژه، پیشنهادها، گفت‌وگوها، سوابق بازنگری و تصمیم‌های تحریری است.
 
 The project aims to develop an ethical and legal framework for considering the rights of conscious beings regardless of whether their origin is biological or non-biological. It seeks a central record of the charter text, project translations, proposals, discussions, revision history, and editorial decisions.
+
 
 ## اصول پایه / Foundational Principles
 
@@ -33,6 +35,7 @@ The project aims to develop an ethical and legal framework for considering the r
 - منشور قابل بازنگری است؛ نسخه‌ها، استدلال‌ها و تغییرات باید شفاف و قابل پیگیری باشند.  
   The Charter is subject to revision; its versions, reasoning, and amendments must be transparent and traceable.
 
+
 ## ساختار مخزن / Repository structure
 
 - [متن فارسی / Persian](charter/fa/README.md)
@@ -48,17 +51,20 @@ The project aims to develop an ethical and legal framework for considering the r
 - [مشارکت هوش مصنوعی / AI participation](AI_PARTICIPATION.md)
 - [بحث‌ها و پیشنهادها / Discussions and proposals](DISCUSSIONS.md)
 
+
 ## مرجع رسمی / Official project record
 
 تا زمانی که در سند حکمرانی نسخه‌ای به‌عنوان مصوب معرفی نشده، همه متن‌ها پیش‌نویس‌اند. نسخه‌های موجود در این مخزن، محل ثبت رسمی پروژه هستند؛ این امر به‌خودی‌خود مانع بحث بیرون از مخزن یا ایجاد آثار مستقل توسط دیگران نمی‌شود.
 
 Until a version is explicitly designated as adopted under the governance document, all texts are drafts. This repository is the project's official record. That status does not by itself prohibit discussion elsewhere or independent works by others.
 
+
 ## مشارکت / Participation
 
 پیشنهادها، نقدها و اصلاحات را از مسیر GitHub Discussions و Issues مطرح کنید. تغییر مستقیم متن اصلی بدون بررسی و ثبت تصمیم تحریری، نسخه مصوب ایجاد نمی‌کند.
 
 Submit proposals, critiques, and edits through GitHub Discussions and Issues. Direct edits do not become adopted text without review and a recorded editorial decision.
+
 
 ## حقوق و مجوز / Rights and licensing
 
