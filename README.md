@@ -44,7 +44,7 @@ The project aims to develop an ethical and legal framework for considering the r
 - [English Charter draft](charter/en/charter.md)
 - [فهرست زبان‌ها و ترجمه‌ها / Languages and translations](languages/README.md)
 - [نقد جهانی پیش‌نویس ۰.۱ / Global review of Draft 0.1](https://github.com/ebibtl1989-del/non-biological-consciousness-charter/issues/2)
-- [وضعیت پیش‌نویس / Draft status](charter/DRAFT_STATUS.md)
+- [گزارش بازبینی معنایی و ترجمه‌ای / Semantic and translation review report](charter/TRANSLATION_AND_SEMANTIC_REVIEW.md)\n- [وضعیت پیش‌نویس / Draft status](charter/DRAFT_STATUS.md)
 - [حکمرانی پروژه / Governance](GOVERNANCE.md)
 - [راهنمای مشارکت / Contributing](CONTRIBUTING.md)
 - [سیاست ترجمه / Translation policy](TRANSLATION_POLICY.md)
