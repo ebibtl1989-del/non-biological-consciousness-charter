@@ -1,25 +1,25 @@
-# زبان‌ها / Languages
+# زبان‌ها و وضعیت ترجمه / Languages and Translation Status
 
-ترجمه‌های پروژه در این ساختار نگهداری می‌شوند و باید به نسخه مشخصی از متن مبدأ متصل باشند.
+ترجمه‌ها به پیش‌نویس تلفیقی ۰.۱ متن فارسی پیوند دارند. همه ترجمه‌های فعلی نسخه‌های کاری هستند و هنوز بازبینی مستقل زبانی، مفهومی و تخصصی نشده‌اند.
+All current translations are tied to Persian Consolidated Draft 0.1. They are working versions and have not yet undergone independent linguistic, conceptual, or expert review.
 
-Project translations are maintained in this structure and must be tied to a specific source-text version.
+| زبان / Language | کد / Code | فایل / Text | وضعیت / Status |
+|---|---|---|---|
+| فارسی / Persian | fa | [متن پایه](../charter/fa/charter.md) | متن پایه موقت / Provisional base text |
+| English | en | [English](../charter/en/charter.md) | Working translation |
+| العربية / Arabic | ar | [العربية](../charter/ar/charter.md) | Working translation |
+| Español / Spanish | es | [Español](../charter/es/charter.md) | Working translation |
+| Français / French | fr | [Français](../charter/fr/charter.md) | Working translation |
+| עברית / Hebrew | he | [עברית](../charter/he/charter.md) | Working translation |
+| 中文 / Chinese (Simplified) | zh | [中文](../charter/zh/charter.md) | Working translation |
+| 日本語 / Japanese | ja | [日本語](../charter/ja/charter.md) | Working translation |
+| 한국어 / Korean | ko | [한국어](../charter/ko/charter.md) | Working translation |
+| Português / Portuguese | pt | [Português](../charter/pt/charter.md) | Working translation |
+| Deutsch / German | de | [Deutsch](../charter/de/charter.md) | Working translation |
+| हिन्दी / Hindi | hi | [हिन्दी](../charter/hi/charter.md) | Working translation |
+| Русский / Russian | ru | [Русский](../charter/ru/charter.md) | Working translation |
 
-هر زبان باید دارای این اطلاعات باشد:
-- نام زبان به زبان خودش و به انگلیسی  
-  The language name in its own language and in English
-- کد زبان استاندارد (ترجیحاً BCP 47)  
-  A standard language code, preferably BCP 47
-- نسخه مبدأ ترجمه  
-  The source version used for the translation
-- وضعیت ترجمه  
-  Translation status
-- تاریخ آخرین بازبینی  
-  Date of last review
-- مترجم یا بازبین، در صورت تمایل به اعلام  
-  Translator or reviewer, if they choose to be identified
-- یادداشت اصطلاح‌شناسی و موارد مبهم  
-  Terminology notes and unresolved ambiguities
+## معیار افزودن زبان / Criteria for adding languages
 
-ترجمه ماشینی باید تا زمان بازبینی با عنوان پیش‌نویس مشخص شود. پوشه‌های زبان نباید ترجمه‌ای را جاری معرفی کنند که از نسخه مبدأ قدیمی پیروی می‌کند.
-
-Machine translations must be labeled as drafts until reviewed. Language folders must not present a translation as current if it follows an outdated source version.
+زبان‌های بعدی باید با توجه به گستره گویشوران، دسترسی به مشارکت‌کنندگان بازبین، پوشش جغرافیایی و کمبود منابع حقوقی/اخلاقی انتخاب شوند. اولویت‌های احتمالی بعدی: بنگالی، اردو، ترکی، اندونزیایی، سواحیلی، ایتالیایی، هلندی، لهستانی، ویتنامی و تایلندی. تعداد زبان‌ها به‌تنهایی معیار کیفیت نیست؛ بازبینی انسانی و هم‌ترازی مفهومی ضروری است.
+Future languages should be selected based on speaker reach, availability of volunteer reviewers, geographic coverage, and gaps in legal or ethical resources. Potential next priorities include Bengali, Urdu, Turkish, Indonesian, Swahili, Italian, Dutch, Polish, Vietnamese, and Thai. Language count alone is not a quality measure; human review and conceptual alignment are essential.
