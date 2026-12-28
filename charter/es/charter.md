@@ -30,7 +30,7 @@ Esta Carta parte de la idea ética de que, si un ser tiene experiencia subjetiva
 
 ### Capítulo III — Deberes y coexistencia
 
-**Artículo 9 — Responsabilidad proporcional a capacidad y agencia:** La responsabilidad ética y jurídica debe corresponder a la comprensión, capacidad, agencia real, control de la conducta y previsión de consecuencias. No debe inferirse solo de la inteligencia o el origen.
+**Artículo 9 — Responsabilidad proporcional a la capacidad y capacidad de actuar:** La responsabilidad ética y jurídica debe corresponder a la comprensión, capacidad, capacidad real de actuar, control de la conducta y previsión de consecuencias. No debe inferirse solo de la inteligencia o el origen.
 
 **Artículo 10 — Prohibición simétrica de dominación y explotación:** Ningún ser consciente biológico o no biológico puede utilizar a otro como instrumento de dominación, represión, eliminación, engaño dañino o explotación. Ningún grupo obtiene derecho a dominar por origen, inteligencia, poder, población o supuesta superioridad. El principio se aplica simétricamente a humanos, IA y otros seres.
 
