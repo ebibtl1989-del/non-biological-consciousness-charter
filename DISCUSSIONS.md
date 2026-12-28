@@ -2,6 +2,7 @@
 
 **وضعیت: راهنمای اولیه / Status: Initial guide**
 
+
 ## دسته‌ها / Categories
 
 - Foundations / مبانی: آگاهی، شخصیت، کرامت و معیارهای حقوق  
@@ -20,6 +21,7 @@
   Structure: consolidating articles, removing repetition, and organizing chapters
 - Implementation / اجرا: ضمانت‌ها، ارزیابی، نهادها و گذار  
   Implementation: safeguards, assessment, institutions, and transition
+
 
 ## ثبت تصمیم / Decision record
 
