@@ -3,6 +3,7 @@
 **وضعیت کنونی: پیش‌نویس تلفیقی ۰.۱ منتشر شده؛ برای نقد عمومی، تصویب نشده است.**  
 **Current status: Consolidated Draft 0.1 published for public critique; not adopted.**
 
+
 ## پیشرفت انجام‌شده / Completed work
 
 - مواد و اصول قبلی در یک چارچوب چهار فصلی و ۱۴ ماده‌ای ادغام شده‌اند؛ تکرارها کاهش یافته و متن برای بازبینی منظم‌تر شده است.  
@@ -13,6 +14,7 @@
   Working translations into Arabic, Spanish, French, Hebrew, Simplified Chinese, Japanese, Korean, Portuguese, German, Hindi, and Russian have also been added.
 - فهرست زبان‌ها و وضعیت ترجمه به‌روزرسانی شده است.  
   The language registry and translation status have been updated.
+
 
 ## اصول تحریری / Editorial principles
 
@@ -29,10 +31,12 @@
 - مسئولیت باید با فهم، ظرفیت، اختیار و توان پیش‌بینی پیامدها متناسب باشد.  
   Responsibility should be proportionate to understanding, capacity, agency, and ability to anticipate consequences.
 
+
 ## وضعیت ترجمه‌ها / Translation status
 
 تمام ترجمه‌های افزوده‌شده نسخه‌های کاری‌اند. بازبینی انسانی مستقل، بررسی اصطلاحات و هم‌ترازی مفهومی هنوز انجام نشده است. ترجمه‌ها نباید نسخه مصوب یا ترجمه حقوقی حرفه‌ای معرفی شوند.  
 All added translations are working versions. Independent human review, terminology review, and conceptual alignment have not yet been completed. They must not be presented as adopted texts or professional legal translations.
+
 
 ## معماری فعلی / Current architecture
 
@@ -40,6 +44,7 @@ All added translations are working versions. Independent human review, terminolo
 2. حقوق بنیادین / Fundamental rights
 3. مسئولیت‌ها و همزیستی / Duties and coexistence
 4. تضمین‌ها و حکمرانی / Safeguards and governance
+
 
 ## کارهای بعدی / Next work
 
