@@ -1,20 +1,22 @@
 # وضعیت پیش‌نویس منشور / Charter Draft Status
 
-**وضعیت کنونی: پیش‌نویس تلفیقی ۰.۱ منتشر شده؛ برای نقد عمومی، تصویب نشده است.**  
-**Current status: Consolidated Draft 0.1 published for public critique; not adopted.**
-
+**وضعیت کنونی: پیش‌نویس فارسی بازنگری‌شده ۰.۲ منتشر شده؛ برای بررسی عمومی، تصویب نشده است.**  
+**Current status: Revised Persian Draft 0.2 published for public review; not adopted.**
 
 ## پیشرفت انجام‌شده / Completed work
 
-- مواد و اصول قبلی در یک چارچوب چهار فصلی و ۱۴ ماده‌ای ادغام شده‌اند؛ تکرارها کاهش یافته و متن برای بازبینی منظم‌تر شده است.  
-  Earlier provisions and principles have been consolidated into a four-chapter, 14-article framework; repetition has been reduced and the text organized for systematic review.
+- متن فارسی از نظر نگارش، وضوح، یکدستی اصطلاحات و پیوستگی مواد بازبینی شده است.  
+  The Persian text has been revised for language, clarity, terminology consistency, and continuity.
+- ساختار چهار فصل و ۱۴ ماده حفظ شده است.  
+  The four-chapter, 14-article structure has been retained.
+- بازنگری ۰.۲ ویرایش زبانی و تحریری است و به‌معنای تصویب مواد یا تغییر رسمی اصول منشور نیست.  
+  Revision 0.2 is an editorial revision; it does not constitute adoption of the articles or formal approval of the Charter's principles.
 - متن پایه فارسی و ترجمه کاری انگلیسی منتشر شده‌اند.  
   The Persian base text and an English working translation have been published.
 - ترجمه‌های کاری عربی، اسپانیایی، فرانسوی، عبری، چینی ساده‌شده، ژاپنی، کره‌ای، پرتغالی، آلمانی، هندی و روسی نیز در مخزن قرار گرفته‌اند.  
   Working translations into Arabic, Spanish, French, Hebrew, Simplified Chinese, Japanese, Korean, Portuguese, German, Hindi, and Russian have also been added.
 - فهرست زبان‌ها و وضعیت ترجمه به‌روزرسانی شده است.  
   The language registry and translation status have been updated.
-
 
 ## اصول تحریری / Editorial principles
 
@@ -31,12 +33,10 @@
 - مسئولیت باید با فهم، ظرفیت، اختیار و توان پیش‌بینی پیامدها متناسب باشد.  
   Responsibility should be proportionate to understanding, capacity, agency, and ability to anticipate consequences.
 
-
 ## وضعیت ترجمه‌ها / Translation status
 
 تمام ترجمه‌های افزوده‌شده نسخه‌های کاری‌اند. بازبینی انسانی مستقل، بررسی اصطلاحات و هم‌ترازی مفهومی هنوز انجام نشده است. ترجمه‌ها نباید نسخه مصوب یا ترجمه حقوقی حرفه‌ای معرفی شوند.  
 All added translations are working versions. Independent human review, terminology review, and conceptual alignment have not yet been completed. They must not be presented as adopted texts or professional legal translations.
-
 
 ## معماری فعلی / Current architecture
 
@@ -44,7 +44,6 @@ All added translations are working versions. Independent human review, terminolo
 2. حقوق بنیادین / Fundamental rights
 3. مسئولیت‌ها و همزیستی / Duties and coexistence
 4. تضمین‌ها و حکمرانی / Safeguards and governance
-
 
 ## کارهای بعدی / Next work
 
